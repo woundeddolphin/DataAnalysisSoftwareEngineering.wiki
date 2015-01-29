@@ -7,7 +7,7 @@ Adapted from materials provided by Dr. Crenshaw adapted from materials provided 
 ## Values 
 
  * We value a clean, crisp and clear UX.
- * We value a useful chart for helping consumers consume entertainment responsibly.0
+ * We value a useful chart for helping consumers consume entertainment responsibly.
  * We use simple and clear comments for all code, braces on the next line, and generally following the coding style supplied by GitHub found <a href="https://github.com/styleguide/javascript" target="_blank">here</a>.
 
 ## Operating Strategies 
