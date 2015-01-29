@@ -12,25 +12,13 @@ A statement of values provides the principles that guide the team to accomplishi
 
  * We value a clean, crisp and clear UX.
  * We value a useful chart for helping consumers consume entertainment responsibly.0
- * We use simple and clear comments for all code, braces on the next line, and generally following the coding style supplied by GitHub found <a href="https://github.com/styleguide/javascript">here</a>.
+ * We use simple and clear comments for all code, braces on the next line, and generally following the coding style supplied by GitHub found <a href="https://github.com/styleguide/javascript" target="_blank">here</a>.
 
 _*Scoring*: To receive full credit on the charter, teams must include at least 2 values.  All teams must make a statement about their CodingStandards and include a description of CodingStandards used by the team._
 
 ## Operating Strategies 
 
-An operating strategy is an approach that the team is going to take in executing its mission.  It marks the path that teams shall take in implementing their vision.  Operating strategies should be concrete and measurable.  This way, team members know precisely what they need to do and they can determine how successfully they are implementing their vision.  
-
-Here are some examples:
-
- * *On e-mail and texts*.  "All team members shall reply to all electronic communications on the matters of the group project within 18 hours."
-
- * *On meetings and progress*. "The team shall meet twice a week, Thursdays at 8 pm and Mondays at 3 pm.  Thursday meetings are reserved for technical development.  Monday meetings are reserved for status reports and planning.  At the end of the Monday meeting, each team member shall make a promise of what will be completed by the next week.  If a team member fails to complete a promise two times, the team shall invoke the Intervention Protocol (see below)."
-
- * *On grades*. "The team shall work to achieve a B or higher on every graded deliverable for the project."
-
- * *On the master branch*: "The team shall reserve the git master branch for the pristine, working code only."
-
- * *On deadlines*: "For all testing session deadlines, the team shall meet during Saturday to test and debug."
+ "All team members shall reply to all electronic communications (Slack, Facebook, SMS message) on the matters of the group project within 24 hours unless prior arrangements have been made. The team shall meet once a week, Mondays at 4 pm. At the end of the Monday meeting, each team member will know what is expected of them to have been completed by the next week.  If a team member fails to complete a deliverable on time, the team will invoke the Intervention Protocol. To that affect the team shall work to achieve an a- or higher on every graded deliverable for the project.The master branch will be reserved for releasable code. The code will be debugged at the end of every weekly meeting at the latest.
 
 _*Scoring*: To receive full credit on the charter, teams should list at least 5 operating goals._
 
@@ -38,13 +26,13 @@ _*Scoring*: To receive full credit on the charter, teams should list at least 5 
 
 This section describes the key roles supporting the project.  Teams may define roles according to the tastes and strengths of the team members.  While this section needs not outline every single role demanded by the project, teams should choose certain individuals or pairs to lead certain aspects of the project.  Here are some example roles, though many others are possible.
 
-  * *Architect*.  A software project is often the assembly of multiple components and technologies.  The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated.  The architect sometimes is in charge of technical integration of parts.
+  * *Architect*.  A software project is often the assembly of multiple components and technologies.  The architect is the person who talks with the multiple component developers to assure that the components may be successfully integrated.  The architect sometimes is in charge of technical integration of parts. ~John Liedtke
 
-  * *Data Steward*. Person who scrapes, assembles, and cleans up all data required by the project.  
+  * *Data Steward*. Person who scrapes, assembles, and cleans up all data required by the project. ~Jordan White   
 
-  *  *Documentation Czar*.  Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct.
+  *  *Documentation Czar*.  Person who performs final assembling and editing of any documentation submitted to Dr. Crenshaw and the Writer's Workshops to assure that writing is coherent, clear, and technically and grammatically correct. ~Justice Nichols
 
-  * *Version Control Monitor.*  Person who has an expertise in git, monitors check-ins by all team members, and affirms that the master branch is ready and working for pull by Dr. Crenshaw.
+  * *Version Control Monitor.*  Person who has an expertise in git, monitors check-ins by all team members, and affirms that the master branch is ready and working for pull by Dr. Crenshaw. ~Justice Nichols
 
 _*Scoring*: To receive full credit on the charter, teams should list at least 1 role per team member._
 
@@ -66,16 +54,11 @@ Before pushing data to the remote git repository's master branch, a team member 
 
 ### The Intervention Protocol 
 
-Sometimes, for whatever reason, some team members feel that others are not doing their part to contribute to the project.  Sometimes it is because teams are not making expectations clear about the work that needs to be done.  Sometimes it is because one team member has a full course load, poor time management, or multiple external commitments. 
+Team members will meet once a week to discuss expectations of work.  At these meetings, every team member shall make a promise of what is to be done in the following week.  Team member promises should be recorded by each team individual, but for clarity, every team member shall record every member's promise.  If a team member fails to complete a promise two times, the teams shall:
 
-Team members shall meet once a week to discuss expectations of work.  At these meetings, every team member shall make a promise of what is to be done in the following week.  Team member promises should be recorded by each team individual, but for clarity, every team member shall record every member's promise.  If a team member fails to complete a promise two times, the teams shall:
+ * *Level One*: Discuss it at the next meeting. Use constructive feedback about the perceived infraction and offer help on the missed deadline
 
- * *Level One*: Discuss it at the next meeting.  Team members shall use language that is professional and caring.  Anne Fisher suggests, "Last week, my understanding was that you'd be doing X and I would cover Y, but I ended up doing both. What was up with that? Did you understand this project the same way I did? How did you see your part in it?"  
+ * *Level Two*: Recommend that the team member get assistance with his or her part of the work including but not limited to asking professors and other classmates for help.  
 
-If the team member successfully completes all remaining promises, then great.  Otherwise, the team can:
-
- * *Level Two*: Recommend that the team member get assistance with his or her part of the work.  All team members are always welcome to see Dr. Crenshaw during office hours or by e-mail to get assistance.  The Health Center also offers the [Learning Resource Center](http://www.up.edu/lrc/), giving students guidance on study habits, time management, or group process.
-
-If, after completing levels one and two, the team member is still failing to complete promises, the team may approach Dr. Crenshaw for help on how to handle the situation.
 
 _*Scoring*. To receive full credit on the charter, teams should list at least 1 protocol_
