@@ -1,7 +1,5 @@
 Adapted from materials provided by Dr. Crenshaw adapted from materials provided by Pete Rooks.
 
-As they complete their charters, teams are encouraged to consult with the Group Process Assistants, located in the Learning Resource Center in Franz 120. Group Process Assistants provide help to groups to systematically think about their social, task, and procedural needs.
-
 ## Mission
 
 "CopyLeft data analysis for a responsible and entertained world."
