@@ -30,9 +30,11 @@ Precondition: A blank webpage is displayed on the screen.
 
 Steps:
 
-Open Chrome
+Open this link
 <a href= "https://www.google.com/fusiontables/DataSource?docid=168XkrG9RuFjeqmZmjz0TZ-QBWHooaMckk9v5MJnk">Fusion Table</a>
 
-Postcondition: The fusion table will be displayed
+Postcondition: The fusion table will be displayed! 
+![](http://i.imgur.com/Dh59nAJ.png)
+
 
 
