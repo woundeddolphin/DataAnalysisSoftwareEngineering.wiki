@@ -34,3 +34,5 @@ Open Chrome
 <a href= "https://www.google.com/fusiontables/DataSource?docid=168XkrG9RuFjeqmZmjz0TZ-QBWHooaMckk9v5MJnk">Fusion Table</a>
 
 Postcondition: The fusion table will be displayed
+
+
