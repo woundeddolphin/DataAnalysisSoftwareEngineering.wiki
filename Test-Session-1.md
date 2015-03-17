@@ -12,9 +12,9 @@ John Liedtke, Justice Nichols, Jordan White
 
 Setup Information
 
-Download Test Suite 0 from http://github.com/woundeddolphin/DataAnalysisSoftwareEngineering/ using “download zip” button.
+1) Download Test Suite 0 from http://github.com/woundeddolphin/DataAnalysisSoftwareEngineering/ using “download zip” button.
 
-Unzip test case from folder.
+2) Unzip test case from folder.
 
 
 Test N1-1-00
@@ -30,9 +30,7 @@ Precondition: An updated chrome browser and a working internet connection.
 
 Steps:
 
-1) Download zip from the git hub page.
-2) Extract file.
-3) Open the index.html file.
+1) Open the index.html file.
 
 
 Postcondition: A page similar to this with 16 genres and 16 years should be displayed 
