@@ -21,19 +21,21 @@ Test N1-1-00
 
 Author: Jordan White & Justice RW Nichols
 
-Name: Observe Google Fusion Table 
+Name: Check basic visualization is querying data and rendering properly.
 
-Purpose: To affirm that the XML has been cleaned an imported into the database.
+Purpose: To affirm that the query and the restrictions on the chart are working properly.
 
 
-Precondition: A blank webpage is displayed on the screen.
+Precondition: An updated chrome browser and a working internet connection.
 
 Steps:
 
-Open this link
-<a href= "https://www.google.com/fusiontables/DataSource?docid=168XkrG9RuFjeqmZmjz0TZ-QBWHooaMckk9v5MJnk">Fusion Table</a>
+1) Download zip from the git hub page.
+2) Extract file.
+3) Open the index.html file.
 
-Postcondition: The fusion table will be displayed! 
+
+Postcondition: A page similar to this with 16 genres and 16 years should be displayed 
 ![](http://i.imgur.com/Dh59nAJ.png)
 
 
