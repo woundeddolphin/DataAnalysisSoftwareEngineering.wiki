@@ -36,7 +36,6 @@ Steps:
 
 
 Postcondition: A page similar to this with 16 genres and 16 years should be displayed 
-![](http://i.imgur.com/Dh59nAJ.png)
-
+![](http://i.imgur.com/EvZdvyH.png)
 
 
