@@ -8,6 +8,7 @@ John Liedtke, Justice Nichols, Jordan White
 
 
 Setup Information
+
 1) Download Test Suite 0 from http://github.com/woundeddolphin/DataAnalysisSoftwareEngineering/ using “download zip” button.
 
 2) Unzip test case from folder.
