@@ -15,11 +15,11 @@ Setup Information
 ********************
 
 
-Test N1-1-00
+Test N1-2-00
 
-Author: Jordan White & Justice RW Nichols
+Author: Jordan White, John Liedtke & Justice RW Nichols
 
-Name: Check basic visualization is querying data and rendering properly.
+Name: Check basic visualization is querying, updating, and rendering properly.
 
 Purpose: To affirm that the query and the restrictions on the chart are working properly.
 
@@ -29,9 +29,8 @@ Precondition: An updated chrome browser and a working internet connection.
 Steps:
 
 1) Open the index.html file.
+2) Press on the radial buttons to select and deselect Genres.
 
-
-Postcondition: A page similar to this with 16 genres and 16 years should be displayed 
-![](http://i.imgur.com/EvZdvyH.png)
+Postcondition: The Graphic should be updated with the new filter applied
 
 
