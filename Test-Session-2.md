@@ -9,9 +9,7 @@ John Liedtke, Justice Nichols, Jordan White
 
 Setup Information
 
-1) Download Test Suite 1 from http://github.com/woundeddolphin/DataAnalysisSoftwareEngineering/ using “download zip” button.
-
-2) Unzip test case from folder.
+1) Click on this <a target="_blank"href="http://woundeddolphin.github.io/DataAnalysisSoftwareEngineering/">Link</a>
 ********************
 
 
@@ -28,8 +26,7 @@ Precondition: An updated chrome browser and a working internet connection.
 
 Steps:
 
-1) Open the index.html file.
-2) Press on the radial buttons to select and deselect Genres.
+1) Press on the checkboxes to select and deselect Genres and observe the changes in the area chart.
 
 Postcondition: The Graphic should be updated with the new filter applied
 
