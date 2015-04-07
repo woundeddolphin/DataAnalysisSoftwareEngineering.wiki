@@ -28,5 +28,5 @@ Steps:
 
 1) Press on the checkboxes to select and deselect Genres and observe the changes in the area chart.
 
-Postcondition: The Graphic should be updated with the new filter applied
+Postcondition: The Graphic should be updated with the new filter applied (note the colors may change when selecting and deselecting)
 
